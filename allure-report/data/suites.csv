@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","8710","invalid user","chromium","2026-11-14","passed","2026-11-14","","loginsignup.spec.js","",""
+"","8766","invalidpassword","chromium","2026-11-14","passed","2026-11-14","","loginsignup.spec.js","",""
+"","8346","signup","chromium","2026-11-14","passed","2026-11-14","","testsignup.spec.js","",""
+"","7800","signupclose","chromium","2026-11-14","passed","2026-11-14","","testsignup.spec.js","",""
+"","8214","invalid credentials","chromium","2026-11-14","passed","2026-11-14","","loginsignup.spec.js","",""
+"","8128","login with credentials","chromium","2026-11-14","passed","2026-11-14","","loginsignup.spec.js","",""
